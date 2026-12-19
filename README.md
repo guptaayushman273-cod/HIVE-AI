@@ -30,8 +30,6 @@ src/hive/
   agents/          Agent contracts and registry
   core/            Request orchestration and execution context
   knowledge/       Local SQLite knowledge store
-  providers/       Model-provider interfaces and adapters
-  research/        Policy-controlled research interfaces
   config.py        Typed application settings
 tests/             Automated tests
 docs/              Architecture, roadmap, security, decisions
@@ -39,17 +37,30 @@ docs/              Architecture, roadmap, security, decisions
 
 ## Quick start
 
-Requires Python 3.11 or newer.
+Use Python 3.11 or newer. In PowerShell, open the repository root and run
 
 ```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -e ".[dev]"
-pytest
+py -3 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe -m hive
 ```
 
-Copy `.env.example` to `.env` if you need to configure optional integrations. Never commit API keys, tokens, passwords, personal data, or local database files.
+The launcher shows help. Try saving a note and finding it again.
+
+```powershell
+.\.venv\Scripts\python.exe -m hive add "First note" "Hello HIVE" --source "personal"
+.\.venv\Scripts\python.exe -m hive search "Hello"
+```
+
+Notes are stored locally in `data/hive.sqlite3` relative to your working directory. Set `$env:HIVE_DATA_DIR` to an absolute directory to share the same database across working directories. Settings read environment variables directly. The sample `.env.example` lists available options.
+
+### Development checks
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
+.\.venv\Scripts\python.exe -m pytest
+.\.venv\Scripts\python.exe -m ruff check .
+```
 
 ## Current capabilities
 
