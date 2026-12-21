@@ -4,6 +4,12 @@
 
 > Status: **Foundation / v0.1.0** · Active development · Not production-ready
 
+## Windows desktop app
+
+[Open the desktop setup guide](desktop/README.md) to run HIVE with a local Qwen3 model, a chat window and specialist agents. After downloading the repository, open the `desktop` folder and run `Setup HIVE.cmd` before using `Start HIVE.cmd`. Model weights and personal workspace data are excluded.
+
+The foundation status and CLI instructions below apply to the original project at the repository root.
+
 ## Vision
 
 HIVE is designed as a local-first AI system that coordinates three cooperating subsystems:

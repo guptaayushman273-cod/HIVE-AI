@@ -1,0 +1,30 @@
+{
+  "host": "127.0.0.1",
+  "dashboard_port": 8787,
+  "guardian_port": 8788,
+  "model_port": 8789,
+  "model_file": "Qwen3-4B-Q4_K_M.gguf",
+  "context_size": 8192,
+  "gpu_layers": 99,
+  "cpu_threads": 6,
+  "max_agents_per_task": 4,
+  "max_agents_total": 40,
+  "max_pending_tasks": 30,
+  "max_goal_chars": 4000,
+  "max_step_tokens": 1200,
+  "minimum_free_ram_mb": 1800,
+  "fetch_domains": [
+    "docs.python.org",
+    "huggingface.co",
+    "github.com",
+    "raw.githubusercontent.com",
+    "arxiv.org",
+    "en.wikipedia.org",
+    "qwenlm.github.io",
+    "feeds.bbci.co.uk"
+  ],
+  "idle_after_seconds": 300,
+  "idle_interval_seconds": 3600,
+  "idle_daily_limit": 4,
+  "warehouse_max_bytes": 134217728
+}

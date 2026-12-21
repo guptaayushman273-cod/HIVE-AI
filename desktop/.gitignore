@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+artifacts/
+models/
+runtime/
+training/*.jsonl
+.pytest_cache/
+
+backups/
+projects/
+.env
