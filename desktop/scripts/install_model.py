@@ -48,7 +48,7 @@ def main():
         pinned=json.loads(manifest_path.read_text())['runtime_release']
         release=get('https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/'+pinned).json()
     else:
-        release = get('https://api.github.com/repos/ggml-org/llama.cpp/releases/latest').json()
+        release = get('https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b11960').json()
     pointer = next((a for a in release['assets'] if a['name'] == 'nightly-tag.txt'), None)
     if pointer:
         tag = get(pointer['browser_download_url']).text.strip()

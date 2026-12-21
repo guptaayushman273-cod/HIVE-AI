@@ -6,7 +6,9 @@
 
 ## Windows desktop app
 
-[Open the desktop setup guide](desktop/README.md) to run HIVE with a local Qwen3 model, a chat window and specialist agents. After downloading the repository, open the `desktop` folder and run `Setup HIVE.cmd` before using `Start HIVE.cmd`. Model weights and personal workspace data are excluded.
+[Open the desktop setup guide](desktop/README.md) to run HIVE with a local Qwen3 model, a chat window and specialist agents. On Windows, install Python 3.13 with **Add to PATH** enabled and Microsoft Edge WebView2. Use **Extract All** on the GitHub ZIP. Double-click **Start HIVE.cmd** in the extracted main folder. First launch installs the desktop dependencies over the internet.
+
+**For AI responses**, run **desktop → Setup HIVE.cmd** to download the model and NVIDIA CUDA runtime. Wait for the installation confirmation, then press **Resume** in HIVE. Opening the window alone does not install the model. If setup fails, keep the error window open.
 
 The foundation status and CLI instructions below apply to the original project at the repository root.
 
